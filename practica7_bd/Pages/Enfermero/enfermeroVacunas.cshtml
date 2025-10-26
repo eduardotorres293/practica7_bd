@@ -1,0 +1,44 @@
+﻿@page
+@model practica7_bd.Pages.Enfermero.enfermeroVacunasModel
+@{
+	ViewData["Title"] = "Enfermero - Vacunas";
+}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <title>Enfermero - Vacunas</title>
+    <link rel="stylesheet" href="~/css/site.css" />
+</head>
+<body>
+    <div class="sidebar">
+        <h3 class="text-center">Sistema Vacunación</h3>
+        <a asp-page="/Enfermero/enfermeroPacientes">Pacientes</a>
+        <a asp-page="/Enfermero/enfermeroVacunas" class="active">Vacunas</a>
+        <a asp-page="/Enfermero/enfermeroCampanas">Campañas</a>
+        <a asp-page="/Enfermero/enfermeroVacunaciones">Vacunaciones</a>
+    </div>
+
+    <div class="content">
+        <h3>Enfermero - Vacunas</h3>
+        <div class="mb-3 d-flex justify-content-between">
+            <input class="form-control w-50" placeholder="Buscar vacuna...">
+        </div>
+
+        <div class="table-container">
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Nombre</th>
+                        <th>Fabricante</th>
+                        <th>Número dosis</th>
+                    </tr>
+                </thead>
+                <tbody><tr><td colspan="4" class="text-center text-muted">No hay datos (vista estática)</td></tr></tbody>
+            </table>
+            <small class="text-muted">Enfermero: lectura de vacunas; para registrar vacunación usar vista de Vacunaciones (Insert).</small>
+        </div>
+    </div>
+</body>
+</html>

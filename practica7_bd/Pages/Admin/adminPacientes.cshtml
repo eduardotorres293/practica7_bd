@@ -1,0 +1,60 @@
+﻿@page
+@model practica7_bd.Pages.Admin.adminPacientesModel
+@{
+    ViewData["Title"] = "Admin - Pacientes";
+}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <title>Admin - Pacientes</title>
+    <link rel="stylesheet" href="~/css/site.css" />
+</head>
+<body>
+    <div class="sidebar">
+        <h3 class="text-center">Sistema Vacunación</h3>
+        <a asp-page="/Admin/adminPacientes" class="active">Pacientes</a>
+        <a asp-page="/Admin/adminVacunas">Vacunas</a>
+        <a asp-page="/Admin/adminCampanas">Campañas</a>
+        <a asp-page="/Admin/adminVacunaciones">Vacunaciones</a>
+    </div>
+
+    <div class="content">
+        <h3>Administración - Pacientes</h3>
+
+        <div class="mb-3 d-flex justify-content-between">
+            <div>
+                <input class="form-control" placeholder="Buscar paciente...">
+            </div>
+            <div>
+                <!-- Admin: puede Crear -->
+                <button class="btn btn-success" type="button">Nuevo paciente</button>
+            </div>
+        </div>
+
+        <div class="table-container">
+            <table class="table table-striped">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Nombre</th>
+                        <th>Apellido</th>
+                        <th>F. Nacimiento</th>
+                        <th>Género</th>
+                        <th>Dirección</th>
+                        <th>Teléfono</th>
+                        <th>Email</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @* Aquí irán los registros *@
+                    <tr><td colspan="9" class="text-center text-muted">No hay datos (vista estática)</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

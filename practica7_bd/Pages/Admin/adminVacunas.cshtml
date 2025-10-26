@@ -1,0 +1,51 @@
+﻿@page
+@model practica7_bd.Pages.Admin.adminVacunasModel
+@{
+    ViewData["Title"] = "Admin - Vacunas";
+}
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <title>Admin - Vacunas</title>
+    <link rel="stylesheet" href="~/css/site.css" />
+</head>
+<body>
+    <div class="sidebar">
+        <h3 class="text-center">Sistema Vacunación</h3>
+        <a asp-page="/Admin/adminPacientes">Pacientes</a>
+        <a asp-page="/Admin/adminVacunas" class="active">Vacunas</a>
+        <a asp-page="/Admin/adminCampanas">Campañas</a>
+        <a asp-page="/Admin/adminVacunaciones">Vacunaciones</a>
+    </div>
+
+    <div class="content">
+        <h3>Administración - Vacunas</h3>
+        <div class="mb-3 d-flex justify-content-between">
+            <input class="form-control w-50" placeholder="Buscar vacuna...">
+            <div>
+                <!-- Admin: puede Crear -->
+                <button class="btn btn-success">Nueva vacuna</button>
+            </div>
+        </div>
+
+        <div class="table-container">
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Nombre</th>
+                        <th>Fabricante</th>
+                        <th>Número dosis</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td colspan="5" class="text-center text-muted">No hay datos (vista estática)</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</body>
+</html>

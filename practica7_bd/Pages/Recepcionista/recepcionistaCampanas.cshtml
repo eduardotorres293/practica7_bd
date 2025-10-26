@@ -1,0 +1,44 @@
+﻿@page
+@model practica7_bd.Pages.Recepcionista.recepcionistaCampanasModel
+@{
+	ViewData["Title"] = "Recepcionista - Campañas";
+}
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <title>Recepcionista - Campañas</title>
+    <link rel="stylesheet" href="~/css/site.css" />
+</head>
+<body>
+    <div class="sidebar">
+        <h3 class="text-center">Sistema Vacunación</h3>
+        <a asp-page="/Recepcionista/recepcionistaPacientes">Pacientes</a>
+        <a asp-page="/Recepcionista/recepcionistaVacunas">Vacunas</a>
+        <a asp-page="/Recepcionista/recepcionistaCampanas" class="active">Campañas</a>
+    </div>
+
+    <div class="content">
+        <h3>Recepcionista - Campañas</h3>
+        <div class="mb-3">
+            <input class="form-control w-50" placeholder="Buscar campaña...">
+        </div>
+
+        <div class="table-container">
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Nombre</th>
+                        <th>Fecha inicio</th>
+                        <th>Fecha fin</th>
+                        <th>Descripción</th>
+                    </tr>
+                </thead>
+                <tbody><tr><td colspan="5" class="text-center text-muted">No hay datos (vista estática)</td></tr></tbody>
+            </table>
+        </div>
+    </div>
+</body>
+</html>

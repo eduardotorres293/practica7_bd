@@ -1,0 +1,44 @@
+﻿@page
+@model practica7_bd.Pages.Medico.medicoVacunasModel
+@{
+    ViewData["Title"] = "Médico - Vacunas";
+}
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <title>Médico - Vacunas</title>
+    <link rel="stylesheet" href="~/css/site.css" />
+</head>
+<body>
+    <div class="sidebar">
+        <h3 class="text-center">Sistema Vacunación</h3>
+        <a asp-page="/Medico/medicoPacientes">Pacientes</a>
+        <a asp-page="/Medico/medicoVacunas" class="active">Vacunas</a>
+        <a asp-page="/Medico/medicoCampanas">Campañas</a>
+        <a asp-page="/Medico/medicoVacunaciones">Vacunaciones</a>
+    </div>
+
+    <div class="content">
+        <h3>Médico - Vacunas</h3>
+        <div class="mb-3 d-flex justify-content-between">
+            <input class="form-control w-50" placeholder="Buscar vacuna...">
+        </div>
+
+        <div class="table-container">
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Nombre</th>
+                        <th>Fabricante</th>
+                        <th>Número dosis</th>
+                    </tr>
+                </thead>
+                <tbody><tr><td colspan="4" class="text-center text-muted">No hay datos (vista estática)</td></tr></tbody>
+            </table>
+        </div>
+    </div>
+</body>
+</html>
